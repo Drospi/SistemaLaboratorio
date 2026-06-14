@@ -1,0 +1,65 @@
+# ==========================================
+# Dependencias de Node.js (Backend y Frontend)
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# Variables de Entorno (¡CRÍTICO!)
+# ==========================================
+# Nunca debes subir tus credenciales a GitHub
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.pem
+
+# ==========================================
+# Frontend (React / Vite)
+# ==========================================
+# Carpetas de compilación de producción
+dist/
+dist-ssr/
+build/
+out/
+
+# Caché y herramientas
+.eslintcache
+.vite/
+.parcel-cache/
+
+# ==========================================
+# Backend (ExpressJS)
+# ==========================================
+# Archivos de logs y carpetas de subidas de usuarios
+logs/
+*.log
+uploads/
+temp/
+coverage/
+
+# ==========================================
+# Archivos del Sistema Operativo
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==========================================
+# Editores y Entornos de Desarrollo (IDE)
+# ==========================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
